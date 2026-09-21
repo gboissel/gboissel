@@ -1,14 +1,14 @@
 # 💫 About Me: 
 - 🎓 **Education**: Computer Science Student at IUT d'Orléans
-- 💼 **Status**: Currently interning at LIFO
+- 💼 **Status**: Studying at <a href="https://www.univ-orleans.fr/fr/iut-orleans/formation/informatique"> IUT'O </a>
 - 🌌 **Community**: Proud member of <a href="https://github.com/Stellaris-7"> @Stellaris-7</a>
 
 > Passionate about software development and system architecture, I focus on building clean, efficient, and maintainable code. 
 
 ## 🚀 Projects & Focus:  
-- 🔭 **Current Project**: Creation of a demonstration website for a visualisation AI <br>
+- 🔭 **Current Project**:Development of an automated image processing software tool using drone imagery for orientation control of the NenuFAR radio telescope antennas.<br>
 
-- 🌱 **Learning in progress**: React for modern web interfaces and C# for robust backend, application and game development.<br>    
+- 🌱 **Learning in progress**: I am currently learning the fundamentals of artificial intelligence. <br>    
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:boissel.gauthier@laposte.net)
