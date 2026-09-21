@@ -6,7 +6,7 @@
 > Passionate about software development and system architecture, I focus on building clean, efficient, and maintainable code. 
 
 ## 🚀 Projects & Focus:  
-- 🔭 **Current Project**:Development of an automated image processing software tool using drone imagery for orientation control of the NenuFAR radio telescope antennas.<br>
+- 🔭 **Current Project**:Development of an automated image processing pipeline utilizing drone imagery and computer vision to monitor antenna orientations for the NenuFAR radio telescope.<br>
 
 - 🌱 **Learning in progress**: I am currently learning the fundamentals of artificial intelligence. <br>    
 
